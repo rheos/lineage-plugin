@@ -1,0 +1,19 @@
+{
+  "name": "lineage",
+  "owner": {
+    "name": "Lineage",
+    "url": "https://lineage.dog"
+  },
+  "metadata": {
+    "description": "Lineage plugin for Claude Code: search dog records and kennels, trace sourced pedigrees and relationships, and rank litters via mcp.lineage.dog."
+  },
+  "plugins": [
+    {
+      "name": "lineage",
+      "source": "./",
+      "description": "Connects to mcp.lineage.dog to search dog records and kennels, trace sourced pedigrees and relationships, rank recent litters, and manage signed-in claims and kennels.",
+      "category": "productivity",
+      "homepage": "https://lineage.dog"
+    }
+  ]
+}

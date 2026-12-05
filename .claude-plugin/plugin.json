@@ -1,0 +1,21 @@
+{
+  "name": "lineage",
+  "version": "1.0.0",
+  "description": "Connects to mcp.lineage.dog to search dog records and kennels, trace sourced pedigrees and relationships, rank recent litters, and manage signed-in claims and kennels.",
+  "author": {
+    "name": "Lineage",
+    "url": "https://lineage.dog"
+  },
+  "homepage": "https://lineage.dog",
+  "repository": "https://github.com/rheos/lineage-plugin",
+  "license": "MIT",
+  "keywords": [
+    "lineage",
+    "dogs",
+    "pedigree",
+    "kennels",
+    "breeding",
+    "genetics",
+    "registry"
+  ]
+}
