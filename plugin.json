@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lineage",
+  "displayName": "Lineage",
+  "version": "1.0.0",
+  "description": "Search dog records and kennels, trace sourced pedigrees and relationships, rank recent litters, and read offspring health reports via Lineage.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find a dog on Lineage and show a 4-generation pedigree with sources",
+    "Check how two dogs on Lineage are related and list their shared ancestors",
+    "Rank recent litters on Lineage by expected genetic share to a specific dog"
+  ],
+  "author": {
+    "name": "Lineage",
+    "url": "https://lineage.dog"
+  },
+  "homepage": "https://lineage.dog",
+  "repository": "https://github.com/rheos/lineage-plugin",
+  "license": "MIT",
+  "keywords": [
+    "lineage",
+    "dogs",
+    "pedigree",
+    "kennels",
+    "breeding",
+    "genetics",
+    "registry"
+  ]
+}

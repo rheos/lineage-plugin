@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lineage": {
+      "type": "http",
+      "url": "https://mcp.lineage.dog"
+    }
+  }
+}
