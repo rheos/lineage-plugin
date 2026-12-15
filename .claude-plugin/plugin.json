@@ -1,6 +1,6 @@
 {
   "name": "lineage",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Connects to mcp.lineage.dog to search dog records and kennels, trace sourced pedigrees and relationships, rank recent litters, and manage signed-in claims and kennels.",
   "author": {
     "name": "Lineage",
